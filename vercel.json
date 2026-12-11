@@ -1,0 +1,12 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": null,
+  "outputDirectory": ".",
+  "rewrites": [
+    { "source": "/feeds/the-onion", "destination": "https://theonion.com/feed/" },
+    { "source": "/feeds/babylon-bee", "destination": "https://babylonbee.com/feed/" },
+    { "source": "/feeds/the-hard-times", "destination": "https://thehardtimes.net/feed/" },
+    { "source": "/feeds/fn/:source", "destination": "/api/satire-feed?source=:source" }
+  ]
+}

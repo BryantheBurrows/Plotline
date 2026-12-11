@@ -76,3 +76,7 @@ Plotline/
 ## License
 
 [MIT](LICENSE)
+
+## Deploying to Vercel
+
+The site also deploys to Vercel with no build step: import the repository in Vercel and keep the default settings. `vercel.json` forwards the satire feeds (the job `netlify.toml` does on Netlify), and `api/satire-feed.mjs` replaces the Netlify function for The Daily Mash at `/feeds/fn/the-daily-mash`. `.vercelignore` keeps the Netlify-only files out of the Vercel upload. If you set up Firebase, add the `.vercel.app` hostname under **Authentication → Settings → Authorized domains**.
